@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Large model files & zips
+python_model/*.pkl
+python_model/*.zip
+python_model/npk_auto_package/
+*.zip
+
+# IDE / Editor
+.history/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Old migration docs (optional)
+COMPLETION_REPORT.md
+MIGRATION_SUMMARY.md
+INDEX.md
+QUICKSTART.md
